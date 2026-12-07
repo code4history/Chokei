@@ -2,7 +2,11 @@
 
 このプロジェクトの主な変更を記録します。版数は [Semantic Versioning](https://semver.org/) に従います。Chokei は npm に公開せず、GitHub のタグと Release で版を示します。
 
-## [Unreleased]
+## [2.1.1] - 2026-12-07
+
+2.1.1-rc.1 と同じ内容の正式版です（版番号のみ変更）。変更点は 2.1.1-rc.1 までの各項を参照してください。
+
+## [2.1.1-rc.1] - 2026-11-26
 
 ### Added
 - `LICENSE` を追加（#17）。`package.json` と README が示す CC BY-SA 4.0 の本文（legalcode）を置いた
